@@ -71,7 +71,8 @@ def register():
             db.session.add(new_user)
             db.session.commit()
 
-        return render_template("secrets.html", name=name.capitalize())
+        return redirect(url_for('home'))
+        # return render_template("secrets.html", name=name.capitalize())
 
 
 
